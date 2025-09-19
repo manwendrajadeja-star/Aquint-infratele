@@ -1,0 +1,7 @@
+{
+  "name": "AQUINT INFRATEL INDIA PVT LTD - Task & Message Hub",
+  "description": "A comprehensive task management and messaging application designed for small teams. It features a Kanban board, employee dashboards, an admin panel, and an AI assistant to boost productivity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
